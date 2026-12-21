@@ -1,9 +1,10 @@
-from flask import Flask
+from flask import Flask,render_template
 
 app=Flask(__name__)
 @app.route('/welcome')
 def welcome():
     return "<center><big>welcome to flaskapp </big></center>"
+
 
 
 if __name__=='__main__':
